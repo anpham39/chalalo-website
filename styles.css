@@ -229,7 +229,7 @@ h2, h3 { text-wrap: balance; }
 .setlist p { color: var(--muted); font-size: 0.98rem; }
 
 .setlist strong { color: var(--text); font-weight: 600; }
-.setlist a { color: var(--mint); text-underline-offset: 4px; white-space: nowrap; }
+.setlist a { display: block; width: fit-content; margin-top: 4px; color: var(--mint); text-underline-offset: 4px; white-space: nowrap; }
 .setlist__signature { background: linear-gradient(90deg, rgba(180, 77, 255, 0.16), rgba(61, 123, 255, 0.05)); }
 .tag { display: inline-block; vertical-align: middle; margin-left: 8px; padding: 0.45em 0.8em; border-radius: 999px; background: var(--beam); font: 500 0.66rem/1 var(--font-mono); letter-spacing: 0.12em; white-space: nowrap; }
 .tag--next { background: none; border: 1px solid var(--mint); color: var(--mint); }
