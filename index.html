@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chalalo DJ duo</title>
+  <meta name="description" content="Chalalo is a Helsinki-based Vinahouse DJ duo bringing culture to the dancefloor. Clubs, festivals, private and cultural events, brand collaborations.">
+  <meta name="theme-color" content="#04050c">
+  <meta property="og:title" content="Chalalo DJ duo">
+  <meta property="og:description" content="Bringing culture to the dancefloor.">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2304050c'/%3E%3Cpath d='M16 48 32 14l16 34' fill='none' stroke='%23b44dff' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700&family=Unbounded:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/duo-shades.webp" media="(min-width: 761px)">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#story">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#top" aria-label="Chalalo, back to top"><img src="assets/logo.png" alt="Chalalo" width="540" height="96"></a>
+    <nav id="menu" aria-label="Sections">
+      <a href="#story">Story</a>
+      <a href="#duo">Duo</a>
+      <a href="#footprint">Footprint</a>
+      <a href="#moments">Moments</a>
+      <a href="#flow">Flow</a>
+    </nav>
+    <a class="nav__cta" href="#booking">Book us</a>
+    <button class="nav__toggle" id="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <picture class="hero__img">
+        <source media="(max-width: 760px)" srcset="assets/duo-salute.webp" width="1000" height="1500">
+        <img src="assets/duo-shades.webp" alt="Duc and Tung of Chalalo looking over their sunglasses" width="2000" height="1333" fetchpriority="high">
+      </picture>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__scan" aria-hidden="true"></div>
+
+      <p class="hud hud--left"><span class="dot"></span>Vinahouse DJ duo<br>Helsinki, Finland</p>
+      <p class="hud hud--right">60.1699&deg; N<br>24.9384&deg; E</p>
+
+      <div class="hero__content">
+        <div class="hero__row">
+          <h1 class="hero__mark">
+            <img class="wordmark wordmark--echo" src="assets/wordmark.png" alt="" width="1084" height="230" aria-hidden="true">
+            <img class="wordmark" src="assets/wordmark.png" alt="Chalalo" width="1084" height="230">
+          </h1>
+          <div class="hero__pitch">
+            <p class="hero__tagline">Bringing culture<br>to the dancefloor</p>
+            <div class="hero__actions">
+              <a class="btn btn--solid" href="#booking">Book Chalalo <span aria-hidden="true">&nearr;</span></a>
+              <a class="btn" href="#footprint">See the footprint</a>
+            </div>
+          </div>
+        </div>
+        <ul class="hero__contacts">
+          <li><a href="https://www.instagram.com/dj.chalalo/" target="_blank" rel="noopener">@dj.chalalo</a></li>
+          <li><a href="https://www.youtube.com/@dj.chalalo" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="mailto:chalalo.dj@gmail.com">chalalo.dj@gmail.com</a></li>
+          <li><a href="tel:+358465639438">(+358) 46 563 9438</a></li>
+        </ul>
+      </div>
+      <canvas class="hero__wave" id="wave" aria-hidden="true"></canvas>
+    </section>
+
+    <!-- Genre ticker -->
+    <div class="ticker" aria-label="Genres: Vinahouse, Hard Dance, Pop remixes, House, Afro House, Tech House">
+      <div class="ticker__track" aria-hidden="true">
+        <span>Vinahouse</span><span>Hard Dance</span><span>Pop remixes</span><span>House</span><span>Afro House</span><span>Tech House</span>
+        <span>Vinahouse</span><span>Hard Dance</span><span>Pop remixes</span><span>House</span><span>Afro House</span><span>Tech House</span>
+      </div>
+    </div>
+
+    <!-- Story -->
+    <section class="story" id="story">
+      <div class="wrap story__grid">
+        <figure class="story__photo reveal">
+          <img src="assets/duo-salute.webp" alt="Duc and Tung in sunglasses, saluting the camera" width="1000" height="1500" loading="lazy">
+          <figcaption><span>Duc</span><span>Tung</span></figcaption>
+        </figure>
+        <div class="story__text">
+          <p class="eyebrow">Story</p>
+          <h2 class="title reveal">The story of Chalalo</h2>
+          <ol class="chapters">
+            <li class="reveal">
+              <h3>It started with curiosity&hellip;</h3>
+              <p>After returning home from Tomorrowland music festival, Tung and Duc decided to try DJing for fun. What started as casual sessions for close circle quickly became a shared passion.</p>
+            </li>
+            <li class="reveal">
+              <h3>&hellip; From hobby to movement &hellip;</h3>
+              <p>What started as casual sets gradually evolved into a shared direction. Over time, music shifted from a side interest to a focus, leading them into more serious DJing, curating gigs, and eventually building their own events.</p>
+            </li>
+            <li class="reveal">
+              <h3>&hellip; Vinahouse, made for peak time &hellip;</h3>
+              <p>Vinahouse is the sound Chalalo chases: a high-energy, uplifting club genre from Vietnam, built for peak time. The mission is to carry it from Asian dancefloors to Europe and the rest of the world.</p>
+            </li>
+            <li class="chapters__now reveal">
+              <h3>&hellip; We don't just play music. <em>We create moments!</em></h3>
+              <p>Crowd control is what sets a Chalalo set apart. A whole room dropping to the floor for the biggest sit-down in Helsinki, then hundreds of voices chanting &ldquo;hey, hey, hey&rdquo; on the way back up. Sound, visuals, atmosphere and cultural influence come together to connect Asian and international audiences across Finland&rsquo;s nightlife scene.</p>
+              <!-- Crowd-control video goes here once the file or link is available:
+              <video class="story__clip" src="assets/sit-down.mp4" poster="assets/sit-down.jpg" controls playsinline preload="none"></video> -->
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Duo / crossfader -->
+    <section class="duo" id="duo">
+      <div class="wrap">
+        <p class="eyebrow">Duo</p>
+        <h2 class="title reveal">Two decks, one booth</h2>
+        <div class="decks" id="decks" style="--mix: 0.5">
+          <figure class="deck deck--a">
+            <img src="assets/duc-seated.webp" alt="Duc seated on a chair in a white tee" width="1000" height="1500" loading="lazy">
+            <figcaption><span class="deck__ch">Deck A</span><span class="deck__name">Duc</span></figcaption>
+          </figure>
+          <figure class="deck deck--b">
+            <img src="assets/tung-seated.webp" alt="Tung leaning back on a chair in sunglasses" width="1000" height="1500" loading="lazy">
+            <figcaption><span class="deck__ch">Deck B</span><span class="deck__name">Tung</span></figcaption>
+          </figure>
+        </div>
+        <div class="fader">
+          <span class="fader__end fader__end--a" aria-hidden="true">A</span>
+          <label class="visually-hidden" for="crossfader">Crossfader: slide between Duc and Tung</label>
+          <input type="range" id="crossfader" min="0" max="100" value="50" step="1">
+          <span class="fader__end fader__end--b" aria-hidden="true">B</span>
+        </div>
+        <p class="fader__hint" aria-hidden="true">Drag the crossfader</p>
+      </div>
+    </section>
+
+    <!-- Footprint -->
+    <section class="footprint" id="footprint">
+      <div class="wrap">
+        <p class="eyebrow">Footprint</p>
+        <h2 class="title reveal">Chalalo&rsquo;s footprint</h2>
+
+        <dl class="stats">
+          <div class="stat reveal"><dt>curated gigs and club events across Helsinki &amp; Tallinn</dt><dd data-count="18" data-suffix="+">18+</dd></div>
+          <div class="stat reveal"><dt>largest crowd so far, Shuffle Play Halloween</dt><dd data-count="850">850</dd></div>
+          <div class="stat reveal"><dt>total attendees across events</dt><dd data-count="3000" data-suffix="+">3,000+</dd></div>
+          <div class="stat reveal"><dt>Instagram views in one month (23 Sep&ndash;23 Oct 2026)</dt><dd data-count="113" data-suffix="K+">113K+</dd></div>
+        </dl>
+
+        <div class="brief">
+          <p class="lead reveal">In just over one year of activity, Chalalo has built a strong presence through DJ performances and community-focused experiences across both daytime and nighttime formats.</p>
+          <ul class="points reveal">
+            <li>Venues include &Auml;&auml;niwalli, Kuudes Linja, Tiivist&auml;m&ouml;, Helsinki Bryggeri, On the Rocks, and others.</li>
+            <li>Strong engagement with Asian communities in Finland with consistently high attendance across events (often near capacity or sold out).</li>
+            <li>Ongoing collaborations with DJs, performers, and creative partners.</li>
+          </ul>
+        </div>
+
+        <ol class="setlist">
+          <li class="reveal">
+            <time datetime="2025-05">May 2025</time>
+            <h3>Maylody 2025</h3>
+            <p>Vietnamese live band + DJ night blending live performance with club energy.</p>
+          </li>
+          <li class="reveal">
+            <time datetime="2025-10">Oct 2025</time>
+            <h3>Helsinki's First Matcha Rave</h3>
+            <p>Daytime club concept combining music, matcha, and immersive social experience. High-demand event with queues from opening until close.</p>
+          </li>
+          <li class="reveal">
+            <time datetime="2025-11">Nov 2025</time>
+            <h3>Tallinn Matcha Rave</h3>
+            <p>Cross-city edition expanding the concept to Estonia.</p>
+          </li>
+          <li class="reveal">
+            <time datetime="2026-05">May 2026</time>
+            <h3>Maylody 2026</h3>
+            <p>Invited back for a second year. <strong>350 attendees.</strong></p>
+          </li>
+          <li class="reveal">
+            <time>May&ndash;Aug 2026</time>
+            <h3>Soli Summer Terrace</h3>
+            <p>Open-air club series at Helsinki Bryggeri focused on peak-time sets. <strong>200+ people every time Chalalo plays.</strong> <a href="https://www.instagram.com/p/DbfamCwAO9k/?img_index=7" target="_blank" rel="noopener">Featured by Time Out Helsinki &nearr;</a></p>
+          </li>
+          <li class="reveal">
+            <time datetime="2026-08-14">14 Aug 2026</time>
+            <h3>Shuffle Play #1</h3>
+            <p>The first edition of Chalalo&rsquo;s own club night, and the Flow weekend afterparty, at Kuudes Linja.</p>
+          </li>
+          <li class="setlist__signature reveal">
+            <time>Mid-Autumn 2026</time>
+            <h3>Chalarave #1 <span class="tag">Signature event</span></h3>
+            <p>Chalalo&rsquo;s first original event: the loudest and biggest Mid-Autumn Festival night in Helsinki. <strong>350 attendees.</strong> <a href="https://www.youtube.com/@dj.chalalo" target="_blank" rel="noopener">Watch the full set on YouTube &nearr;</a></p>
+          </li>
+          <li class="reveal">
+            <time datetime="2026-10-30">30 Oct 2026</time>
+            <h3>Shuffle Play #2: Halloween</h3>
+            <p>Two packed rooms at &Auml;&auml;niwalli. <strong>850 attendees</strong>, Chalalo&rsquo;s biggest event so far.</p>
+          </li>
+          <li class="reveal">
+            <time datetime="2027-01-02">2 Jan 2027</time>
+            <h3>Shuffle Play #3 <span class="tag tag--next">Up next</span></h3>
+            <p>The third edition opens a bigger year for the series.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Moments -->
+    <section class="moments" id="moments">
+      <div class="wrap">
+        <p class="eyebrow">Moments</p>
+        <h2 class="title reveal">We create moments</h2>
+      </div>
+      <div class="wrap mosaic">
+        <figure class="tile tile--video tile--a reveal">
+          <video src="assets/video/shuffle-play-kuudes-linja.mp4" poster="assets/video/shuffle-play-kuudes-linja.jpg" controls playsinline preload="none" width="1280" height="720" aria-label="Video: Chalalo behind the decks at Shuffle Play #1, the Flow weekend afterparty at Kuudes Linja"></video>
+          <figcaption><span>Shuffle Play #1 &middot; Flow afterparty</span>Kuudes Linja</figcaption>
+        </figure>
+        <figure class="tile tile--video tile--b reveal">
+          <video src="assets/video/maylody-aaniwalli.mp4" poster="assets/video/maylody-aaniwalli.jpg" controls playsinline preload="none" width="720" height="1280" aria-label="Video: the crowd jumping at Maylody, &Auml;&auml;niwalli"></video>
+          <figcaption><span>Maylody</span>&Auml;&auml;niwalli</figcaption>
+        </figure>
+        <figure class="tile tile--c reveal">
+          <img src="assets/photo-booth-lights.jpg" alt="Duc and Tung at the decks, seen from behind, facing a costumed crowd under blue light beams" width="1800" height="1200" loading="lazy">
+        </figure>
+        <figure class="tile tile--d reveal">
+          <img src="assets/photo-ao-dai.jpg" alt="Duc and Tung DJing in red and gold &aacute;o d&agrave;i with the Chalalo name on the screen behind them" width="1800" height="1200" loading="lazy">
+        </figure>
+        <figure class="tile tile--video tile--e reveal">
+          <video src="assets/video/matcha-rave-tallinn.mp4" poster="assets/video/matcha-rave-tallinn.jpg" controls playsinline preload="none" width="720" height="1280" aria-label="Video: the daytime crowd dancing at Matcha Rave in Tallinn"></video>
+          <figcaption><span>Matcha Rave</span>Tallinn</figcaption>
+        </figure>
+        <figure class="tile tile--f reveal">
+          <img src="assets/photo-terrace.jpg" alt="Hands in the air at an open-air terrace set under string lights" width="1700" height="1133" loading="lazy">
+        </figure>
+        <figure class="tile tile--g reveal">
+          <img src="assets/photo-club.jpg" alt="Chalalo behind the decks in a packed, chandelier-lit bar" width="1392" height="924" loading="lazy">
+        </figure>
+        <figure class="tile tile--h reveal">
+          <img src="assets/photo-crowd.jpg" alt="A crowd posing for a selfie with the DJs from the booth" width="1392" height="924" loading="lazy">
+        </figure>
+        <figure class="tile tile--video tile--i reveal">
+          <video src="assets/video/shuffle-play-halloween-aaniwalli.mp4" poster="assets/video/shuffle-play-halloween-aaniwalli.jpg" controls playsinline preload="none" width="720" height="1196" aria-label="Video: the front row dancing at Shuffle Play #2, the Halloween edition at &Auml;&auml;niwalli"></video>
+          <figcaption><span>Shuffle Play #2 &middot; Halloween</span>&Auml;&auml;niwalli</figcaption>
+        </figure>
+        <figure class="tile tile--video tile--j reveal">
+          <video src="assets/video/chalarave-helsinki-nights.mp4" poster="assets/video/chalarave-helsinki-nights.jpg" controls playsinline preload="none" width="1280" height="720" aria-label="Video: Duc and Tung on stage above a packed floor at Chalarave #1"></video>
+          <figcaption><span>Chalarave #1</span>Helsinki Nights</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Flow pitch -->
+    <section class="flow" id="flow">
+      <div class="wrap">
+        <p class="eyebrow">Flow Festival</p>
+        <h2 class="title reveal">What we bring to Flow</h2>
+        <ul class="offers">
+          <li class="reveal"><h3>A high-energy Vinahouse set made for a festival crowd</h3></li>
+          <li class="reveal"><h3>A loyal Asian and international community in Helsinki</h3></li>
+          <li class="reveal"><h3>Crowd control that turns a set into a show</h3></li>
+          <li class="reveal"><h3>A proven draw: 850 people at our biggest night, 113K+ Instagram views in a month</h3></li>
+        </ul>
+        <div class="flow__cta reveal">
+          <p>Last August, we played Flow weekend afterparty. <em>This August, let&rsquo;s bring it to Flow festival.</em></p>
+          <a class="btn btn--solid" href="mailto:chalalo.dj@gmail.com?subject=Chalalo%20at%20Flow%20Festival">Talk to us <span aria-hidden="true">&nearr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking -->
+    <section class="booking" id="booking">
+      <div class="wrap booking__grid">
+        <figure class="booking__photo reveal">
+          <img src="assets/duo-standing.webp" alt="Duc and Tung standing side by side, grinning" width="1000" height="1500" loading="lazy">
+          <ul class="pillars">
+            <li>Performance-driven.</li>
+            <li>Cultural connection.</li>
+            <li>Versatile sound.</li>
+            <li>Experience first.</li>
+          </ul>
+        </figure>
+        <div class="booking__body">
+          <p class="eyebrow">Booking</p>
+          <h2 class="title reveal">Let&rsquo;s connect!</h2>
+
+          <h3 class="label">Available for</h3>
+          <ul class="formats">
+            <li>Clubs</li>
+            <li>Festivals</li>
+            <li>Private Events</li>
+            <li>Cultural Events</li>
+            <li>Brand Collaborations</li>
+          </ul>
+
+          <div class="contact">
+            <dl>
+              <div><dt>Email</dt><dd><a href="mailto:chalalo.dj@gmail.com">chalalo.dj@gmail.com</a></dd></div>
+              <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/dj.chalalo/" target="_blank" rel="noopener">@dj.chalalo</a></dd></div>
+              <div><dt>YouTube</dt><dd><a href="https://www.youtube.com/@dj.chalalo" target="_blank" rel="noopener">@dj.chalalo</a></dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+358465639438">+358 46 563 9438</a></dd></div>
+            </dl>
+            <a class="contact__qr" href="https://www.instagram.com/dj.chalalo/" target="_blank" rel="noopener">
+              <img src="assets/instagram-qr.png" alt="QR code for the @dj.chalalo Instagram profile" width="308" height="308" loading="lazy">
+            </a>
+          </div>
+          <a class="btn btn--solid btn--wide" href="mailto:chalalo.dj@gmail.com?subject=Booking%20request%20for%20Chalalo">Send a booking request <span aria-hidden="true">&nearr;</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/logo.png" alt="Chalalo" width="540" height="96">
+    <p>Bringing culture to the dancefloor</p>
+    <p><a href="https://www.instagram.com/dj.chalalo/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.youtube.com/@dj.chalalo" target="_blank" rel="noopener">YouTube</a></p>
+  </footer>
+
+  <a class="to-top" id="to-top" href="#top" aria-label="Back to top">&uarr;</a>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

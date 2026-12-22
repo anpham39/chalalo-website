@@ -1,0 +1,6 @@
+# Original full-size videos; the page uses the 720p copies in assets/video/
+/assets/*.mp4
+/assets/*.mov
+/assets/*.MOV
+
+.DS_Store
