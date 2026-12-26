@@ -23,6 +23,39 @@ document.getElementById('menu').addEventListener('click', (e) => { if (e.target.
 addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
 matchMedia('(min-width: 761px)').addEventListener('change', () => setMenu(false));
 
+// Moments: full-screen button per tile (shown on phones via CSS)
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = lightbox.querySelector('img');
+const expandIcon = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2h4v4M6 14H2v-4M14 2 9.5 6.5M2 14l4.5-4.5"/></svg>';
+for (const tile of document.querySelectorAll('.mosaic .tile')) {
+  const video = tile.querySelector('video');
+  const img = tile.querySelector('img');
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'tile__expand';
+  btn.setAttribute('aria-label', video ? 'Play video full screen' : 'View photo full screen');
+  btn.innerHTML = expandIcon;
+  btn.addEventListener('click', () => {
+    if (video) {
+      // iPhone Safari only offers webkitEnterFullscreen, and only on <video>
+      if (video.requestFullscreen) video.requestFullscreen().catch(() => {});
+      else if (video.webkitEnterFullscreen) {
+        // throws before metadata is loaded, and the videos use preload="none"
+        const enter = () => { try { video.webkitEnterFullscreen(); } catch {} };
+        if (video.readyState >= 1) enter();
+        else video.addEventListener('loadedmetadata', enter, { once: true });
+      }
+      video.play().catch(() => {});
+    } else {
+      lightboxImg.src = img.currentSrc || img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.showModal();
+    }
+  });
+  tile.append(btn);
+}
+lightbox.addEventListener('click', () => lightbox.close()); // tap anywhere to close
+
 // Crossfader: 0 = Duc (deck A), 1 = Tung (deck B)
 const decks = document.getElementById('decks');
 const fader = document.getElementById('crossfader');

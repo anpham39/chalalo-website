@@ -85,7 +85,10 @@
     <section class="story" id="story">
       <div class="wrap story__grid">
         <figure class="story__photo reveal">
-          <img src="assets/duo-salute.webp" alt="Duc and Tung in sunglasses, saluting the camera" width="1000" height="1500" loading="lazy">
+          <picture>
+            <source media="(max-width: 760px)" srcset="assets/duo-shades.webp" width="2000" height="1333">
+            <img src="assets/duo-salute.webp" alt="Duc and Tung in sunglasses, posing for the camera" width="1000" height="1500" loading="lazy">
+          </picture>
           <figcaption><span>Duc</span><span>Tung</span></figcaption>
         </figure>
         <div class="story__text">
@@ -119,15 +122,15 @@
     <section class="duo" id="duo">
       <div class="wrap">
         <p class="eyebrow">Duo</p>
-        <h2 class="title reveal">Two decks, one booth</h2>
+        <h2 class="title reveal">Two sides, one mix</h2>
         <div class="decks" id="decks" style="--mix: 0.5">
           <figure class="deck deck--a">
             <img src="assets/duc-seated.webp" alt="Duc seated on a chair in a white tee" width="1000" height="1500" loading="lazy">
-            <figcaption><span class="deck__ch">Deck A</span><span class="deck__name">Duc</span></figcaption>
+            <figcaption><span class="deck__ch">Channel A</span><span class="deck__name">Duc</span></figcaption>
           </figure>
           <figure class="deck deck--b">
             <img src="assets/tung-seated.webp" alt="Tung leaning back on a chair in sunglasses" width="1000" height="1500" loading="lazy">
-            <figcaption><span class="deck__ch">Deck B</span><span class="deck__name">Tung</span></figcaption>
+            <figcaption><span class="deck__ch">Channel B</span><span class="deck__name">Tung</span></figcaption>
           </figure>
         </div>
         <div class="fader">
@@ -262,6 +265,11 @@
       </div>
     </section>
 
+    <dialog class="lightbox" id="lightbox" aria-label="Photo, full screen">
+      <img alt="">
+      <button class="lightbox__close" type="button" aria-label="Close full screen">&times;</button>
+    </dialog>
+
     <!-- Flow pitch -->
     <section class="flow" id="flow">
       <div class="wrap">
@@ -284,7 +292,7 @@
     <section class="booking" id="booking">
       <div class="wrap booking__grid">
         <figure class="booking__photo reveal">
-          <img src="assets/duo-standing.webp" alt="Duc and Tung standing side by side, grinning" width="1000" height="1500" loading="lazy">
+          <img src="assets/duo-topdown.webp" alt="Duc and Tung in sunglasses, laughing up at the camera from below" width="1000" height="1500" loading="lazy">
           <ul class="pillars">
             <li>Performance-driven.</li>
             <li>Cultural connection.</li>
