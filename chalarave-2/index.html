@@ -20,7 +20,21 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main>
+  <a class="skip" href="#info">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#top" aria-label="Chalalo, back to top"><img src="../assets/logo.png" alt="Chalalo" width="540" height="96"></a>
+    <nav id="menu" aria-label="Sections">
+      <a href="#info">Event info</a>
+      <a href="#theme">Dress code</a>
+      <a href="#program">Program</a>
+      <a href="#proof">Track record</a>
+    </nav>
+    <a class="nav__cta" href="#end">Host this night</a>
+    <button class="nav__toggle" id="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
     <!-- Cover -->
     <header class="cover">
       <div class="cover__glow" aria-hidden="true"></div>
@@ -44,7 +58,7 @@
     </header>
 
     <!-- Event info -->
-    <section class="section">
+    <section class="section" id="info">
       <div class="wrap">
         <p class="eyebrow">Event info</p>
         <h2 class="title">A Women&rsquo;s Day themed club night</h2>
@@ -70,8 +84,9 @@
           <article class="card">
             <h3>Atmosphere</h3>
             <p>High-energy Vinahouse and singalong beats</p>
-            <p>Midnight Roses decor and side activities</p>
-            <p>Black, red and burgundy colour code</p>
+            <p>A chic, girly concept with Midnight Roses decor</p>
+            <p>Girly side activities, for example a rose photo corner, a glitter and touch-up station, and more</p>
+            <p>Dance performance choreographed to the DJ set</p>
           </article>
           <article class="card">
             <h3>Who&rsquo;s coming</h3>
@@ -85,7 +100,7 @@
     </section>
 
     <!-- Dress code & theme -->
-    <section class="section section--theme">
+    <section class="section section--theme" id="theme">
       <div class="wrap theme">
         <div>
           <p class="eyebrow">Dress code &amp; theme</p>
@@ -101,7 +116,7 @@
     </section>
 
     <!-- Program -->
-    <section class="section section--program">
+    <section class="section section--program" id="program">
       <div class="wrap">
         <p class="eyebrow">Event program</p>
         <h2 class="title">Four hours, three sets</h2>
@@ -150,19 +165,22 @@
           <p class="eyebrow">Track record</p>
           <h2 class="title"><span class="nowrap">Chalarave #1</span> drew <span class="nowrap">350 guests</span></h2>
           <p>Chalalo&rsquo;s first original event was the loudest and biggest Mid-Autumn Festival night in Helsinki. It was planned for around 200 guests and <strong>350 attended</strong>.</p>
-          <p><a href="https://www.youtube.com/watch?v=11xq3oMRM10" target="_blank" rel="noopener">Watch the full Chalarave #1 set on YouTube &nearr;</a></p>
+          <p class="proof__links"><a href="https://www.youtube.com/watch?v=11xq3oMRM10" target="_blank" rel="noopener">Watch the full Chalarave #1 set on YouTube &nearr;</a><a href="https://chalalo.com/?for=venue" target="_blank" rel="noopener">More about Chalalo at chalalo.com &nearr;</a></p>
         </div>
         <dl class="stats">
           <div><dd>18+</dd><dt>gigs and club events across Helsinki &amp; Tallinn</dt></div>
-          <div><dd>850</dd><dt>largest crowd so far, Shuffle Play Halloween</dt></div>
+          <div><dd>850</dd><dt>largest crowd so far, Shuffle Play Halloween at Ääniwalli</dt></div>
           <div><dd>3,000+</dd><dt>total attendees</dt></div>
         </dl>
         <figure class="proof__feature"><video src="../assets/video/chalarave-helsinki-nights.mp4" poster="../assets/video/chalarave-helsinki-nights.jpg" controls playsinline preload="none" width="1280" height="720" aria-label="Video: Chalalo on stage at Chalarave #1"></video></figure>
         <div class="proof__side">
           <figure><video src="../assets/video/chalarave-beauty-and-a-beat.mp4" poster="../assets/video/chalarave-beauty-and-a-beat.jpg" controls playsinline preload="none" width="1280" height="720" aria-label="Video: Chalalo behind the decks at Chalarave #1, arms out to the crowd"></video></figure>
-          <figure><video src="../assets/video/chalarave-gangnam-style.mp4" poster="../assets/video/chalarave-gangnam-style.jpg" controls playsinline preload="none" width="1280" height="720" aria-label="Video: the crowd dancing in front of Chalalo at Chalarave #1"></video></figure>
+          <figure><video src="../assets/video/chalarave-tuyet-yeu-thuong.mp4" poster="../assets/video/chalarave-tuyet-yeu-thuong.jpg" controls playsinline preload="none" width="1280" height="720" aria-label="Video: a birthday singalong with the crowd at Chalarave #1"></video></figure>
         </div>
-        <p class="proof__caption">Chalarave #1, Mid-Autumn Festival Edition</p>
+        <div class="proof__foot">
+          <p class="proof__caption">Chalarave #1, Mid-Autumn Festival Edition</p>
+          <a class="btn" href="https://chalalo.com/?for=venue#moments" target="_blank" rel="noopener">More vibes from our events <span aria-hidden="true">&nearr;</span></a>
+        </div>
       </div>
     </section>
 
@@ -175,6 +193,7 @@
           <li><span>Email</span><a href="mailto:chalalo.dj@gmail.com">chalalo.dj@gmail.com</a></li>
           <li><span>Phone</span><a href="tel:+358465639438">+358 46 563 9438</a></li>
           <li><span>Instagram</span><a href="https://www.instagram.com/dj.chalalo/" target="_blank" rel="noopener">@dj.chalalo</a></li>
+          <li><span>Website</span><a href="https://chalalo.com/?for=venue" target="_blank" rel="noopener">chalalo.com</a></li>
         </ul>
       </div>
     </section>
@@ -182,9 +201,28 @@
 
   <footer class="footer">
     <div class="wrap">
-      <a href="/"><img src="../assets/wordmark.png" alt="Chalalo" height="18"></a>
+      <a href="https://chalalo.com/?for=venue" target="_blank" rel="noopener" aria-label="Chalalo, main website"><img src="../assets/logo.png" alt="Chalalo" width="540" height="96"></a>
       <span>Bringing culture to the dancefloor</span>
     </div>
   </footer>
+
+  <script>
+    // Nav: solid once scrolled; phone menu closes on link tap, Escape, or leaving phone width
+    const nav = document.getElementById('nav');
+    const toggle = document.getElementById('menu-toggle');
+    const onScroll = () => nav.classList.toggle('nav--solid', scrollY > 24);
+    addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+    const setMenu = (open) => {
+      nav.classList.toggle('nav--open', open);
+      document.documentElement.classList.toggle('menu-open', open);
+      toggle.setAttribute('aria-expanded', open);
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    toggle.addEventListener('click', () => setMenu(!nav.classList.contains('nav--open')));
+    document.getElementById('menu').addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+    addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+    matchMedia('(min-width: 761px)').addEventListener('change', () => setMenu(false));
+  </script>
 </body>
 </html>

@@ -384,3 +384,6 @@ h2, h3 { text-wrap: balance; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* Flow pitch hidden for visitors arriving from a venue pitch page */
+.for-venue #flow, .for-venue .nav a[href="#flow"] { display: none; }
